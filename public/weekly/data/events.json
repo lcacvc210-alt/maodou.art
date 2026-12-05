@@ -1,5 +1,5 @@
 {
-  "week_start": "2026-11-23",
+  "week_start": "2026-12-07",
   "checked_on": "2026-11-08",
   "events": [
     {
@@ -494,16 +494,92 @@
       "expectations": [],
       "verified_on": "2026-11-29",
       "verification_method": "official_calendar_sync"
+    },
+    {
+      "uid": "ons-uklabourmarketdecember2026",
+      "start_at": "2026-12-15T07:00:00.000Z",
+      "category": "finance",
+      "title": "英国劳动力市场报告",
+      "summary": "按 英国国家统计局 ONS 的官方发布日历同步，实际安排以发布方为准。",
+      "tag": "就业数据",
+      "level": 2,
+      "status": "官方已排期",
+      "publication_status": "published",
+      "source_id": "ons",
+      "source_name": "英国国家统计局 ONS",
+      "source_url": "https://www.ons.gov.uk/releases/uklabourmarketdecember2026",
+      "source_timezone": "Europe/London",
+      "original_time": "2026-12-15 07:00 GMT",
+      "expectations": [],
+      "verified_on": "2026-12-06",
+      "verification_method": "official_calendar_sync"
+    },
+    {
+      "uid": "ons-producerpriceinflationuknovember2026",
+      "start_at": "2026-12-16T07:00:00.000Z",
+      "category": "finance",
+      "title": "英国生产者价格指数",
+      "summary": "按 英国国家统计局 ONS 的官方发布日历同步，实际安排以发布方为准。",
+      "tag": "通胀",
+      "level": 2,
+      "status": "官方已排期",
+      "publication_status": "published",
+      "source_id": "ons",
+      "source_name": "英国国家统计局 ONS",
+      "source_url": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026",
+      "source_timezone": "Europe/London",
+      "original_time": "2026-12-16 07:00 GMT",
+      "expectations": [],
+      "verified_on": "2026-12-06",
+      "verification_method": "official_calendar_sync"
+    },
+    {
+      "uid": "ons-consumerpriceinflationuknovember2026",
+      "start_at": "2026-12-16T07:00:00.000Z",
+      "category": "finance",
+      "title": "英国消费者价格指数",
+      "summary": "按 英国国家统计局 ONS 的官方发布日历同步，实际安排以发布方为准。",
+      "tag": "通胀",
+      "level": 2,
+      "status": "官方已排期",
+      "publication_status": "published",
+      "source_id": "ons",
+      "source_name": "英国国家统计局 ONS",
+      "source_url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
+      "source_timezone": "Europe/London",
+      "original_time": "2026-12-16 07:00 GMT",
+      "expectations": [],
+      "verified_on": "2026-12-06",
+      "verification_method": "official_calendar_sync"
+    },
+    {
+      "uid": "ons-retailsalesgreatbritainnovember2026",
+      "start_at": "2026-12-18T07:00:00.000Z",
+      "category": "finance",
+      "title": "英国零售销售",
+      "summary": "按 英国国家统计局 ONS 的官方发布日历同步，实际安排以发布方为准。",
+      "tag": "消费",
+      "level": 2,
+      "status": "官方已排期",
+      "publication_status": "published",
+      "source_id": "ons",
+      "source_name": "英国国家统计局 ONS",
+      "source_url": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026",
+      "source_timezone": "Europe/London",
+      "original_time": "2026-12-18 07:00 GMT",
+      "expectations": [],
+      "verified_on": "2026-12-06",
+      "verification_method": "official_calendar_sync"
     }
   ],
   "sync": {
-    "last_success_at": "2026-12-04T18:06:14.513Z",
-    "checked_through": "2026-12-13",
+    "last_success_at": "2026-12-05T18:07:51.014Z",
+    "checked_through": "2026-12-20",
     "sources": [
       "美国 BEA",
       "英国 ONS"
     ],
-    "matched_events": 1,
+    "matched_events": 5,
     "forecasts_automatic": false
   }
 }
