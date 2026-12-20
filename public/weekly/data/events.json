@@ -1,5 +1,5 @@
 {
-  "week_start": "2026-12-14",
+  "week_start": "2026-12-21",
   "checked_on": "2026-11-08",
   "events": [
     {
@@ -611,13 +611,13 @@
     }
   ],
   "sync": {
-    "last_success_at": "2026-12-19T15:02:35.615Z",
-    "checked_through": "2026-12-27",
+    "last_success_at": "2026-12-20T15:17:31.892Z",
+    "checked_through": "2027-01-03",
     "sources": [
       "美国 BEA",
       "英国 ONS"
     ],
-    "matched_events": 6,
+    "matched_events": 2,
     "forecasts_automatic": false
   }
 }
